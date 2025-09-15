@@ -1,0 +1,49 @@
+# ===================================================================
+# 중앙 설정 파일 (Global Configuration)
+# ===================================================================
+
+# -- 기본 설정
+seed: 42
+device: 'cuda' # 'cuda' 또는 'cpu'
+
+# -- 샘플링 모드 설정
+sampling:
+  enabled: false      # 샘플 모드를 켤지(true) 끌지(false) 결정
+  num_samples: 100    # 샘플 모드일 때 사용할 데이터 개수
+
+# -- 데이터 경로 설정
+# 원본 데이터가 있는 Google Drive 경로
+source_data:
+  train_dir: '../../data/train/images'
+  test_dir: '../../data/test/images' # 베이스라인의 validation set이 이제 test set으로 사용됨
+
+# -- 데이터 분할 설정
+data_split:
+  val_ratio: 0.2 # 훈련 데이터 중 검증 데이터로 사용할 비율 (20%)
+
+# -- 모델 설정
+model:
+  architecture: 'DeepLabV3Plus'
+  encoder_name: 'efficientnet-b4'
+  encoder_weights: 'imagenet'
+  in_channels: 3
+  num_classes: 1
+
+# -- 학습 설정
+training:
+  epochs: 50
+  batch_size: 4
+  learning_rate: 0.001
+  num_workers: 2
+
+# -- 검증 설정
+validation:
+  val_period: 5
+
+# -- 결과 저장 경로
+output:
+  # 모든 결과물이 저장될 최상위 폴더
+  base_dir: '../../output'
+  
+  # 이번 실험을 대표하는 이름. 이 이름으로 폴더가 생성됨.
+  experiment_name: 'DeepLabV3Plus-efficientnet-b4-epoch50'

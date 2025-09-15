@@ -1,0 +1,7 @@
+*.tif
+.project-m3/
+*.pth
+*.png
+*.zip
+.ipynb_checkpoints/
+__pycache__/
