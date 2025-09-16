@@ -1,0 +1,8 @@
+2025-09-16 12:11:07,846 - INFO - --- Starting Test ---
+2025-09-16 12:11:07,846 - INFO - 테스트할 실험 폴더: ../../output/Segformer_efficientnet-b4_epoch30_20250916_041357
+2025-09-16 12:11:07,848 - INFO - --- FULL DATA MODE: Using all 1000 files for test... ---
+2025-09-16 12:11:07,850 - INFO - Total training data paths prepared: 1000
+2025-09-16 12:11:09,268 - INFO - --- Starting Prediction, outputs will be saved to '../../output/Segformer_efficientnet-b4_epoch30_20250916_041357/predictions' ---
+2025-09-16 12:11:20,300 - INFO - 
+--- Final Test Result ---
+2025-09-16 12:11:20,301 - INFO - Test metric appended to: ../../output/Segformer_efficientnet-b4_epoch30_20250916_041357/training_log.csv

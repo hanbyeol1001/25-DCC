@@ -1,0 +1,10 @@
+2025-09-16 14:04:09,508 - INFO - Final config saved to: ../../output/Segformer_efficientnet-b7_epoch30_20250916_140409/config.yaml
+2025-09-16 14:04:09,508 - INFO - --- Splitting Train/Validation Data ---
+2025-09-16 14:04:09,515 - INFO - --- FULL DATA MODE: Using all 8000 files for train... ---
+2025-09-16 14:04:09,535 - INFO - Total training data paths prepared: 8000
+2025-09-16 14:04:09,535 - INFO - Data prepared: 6400 train samples, 1600 validation samples.
+2025-09-16 14:04:12,846 - INFO - --- Starting Training ---
+2025-09-16 14:04:12,849 - INFO - All outputs for this run will be saved in: ../../output/Segformer_efficientnet-b7_epoch30_20250916_140409
+2025-09-16 14:08:21,723 - INFO - 
+Ep01 | Train Loss 0.1524 mIoU 0.8179
+2025-09-16 14:08:21,723 - INFO - 

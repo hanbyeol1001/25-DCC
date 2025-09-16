@@ -3,6 +3,8 @@ import torch
 import rasterio
 import numpy as np
 from torch.utils.data import Dataset
+import logging
+import random
 
 class CustomImageDataset(Dataset):
     """
@@ -59,3 +61,40 @@ class CustomImageDataset(Dataset):
     def __len__(self):
         return len(self.image_paths)
 
+
+def prepare_data(config, data_type='train'):
+    source_dir = config['source_data'][f'{data_type}_dir']
+    source_img_dir = source_dir
+    source_lbl_dir = os.path.join(source_dir, 'labels')
+    logger = logging.getLogger(__name__)
+    
+
+    # 1. 원격 드라이브의 이미지와 라벨 폴더를 스캔
+    # `.tif` 파일만 필터링합니다.
+    all_img_files = sorted([f for f in os.listdir(source_img_dir) if f.endswith('.tif')])
+    all_lbl_files_set = set(os.listdir(source_lbl_dir))
+
+    # 2. 샘플링 모드 적용
+    if config['sampling']['enabled']:
+        logger.info(f"--- SAMPLE MODE ON: Selecting {config['sampling']['num_samples']} samples for {data_type}... ---")
+        random.shuffle(all_img_files)
+        files_to_use = all_img_files[:config['sampling']['num_samples']]
+    else:
+        logger.info(f"--- FULL DATA MODE: Using all {len(all_img_files)} files for {data_type}... ---")
+        files_to_use = all_img_files
+
+    # 3. 이미지와 라벨 파일의 전체 경로를 생성합니다.
+    img_paths = [os.path.join(source_img_dir, f) for f in files_to_use]
+    lbl_paths = [os.path.join(source_lbl_dir, f) for f in files_to_use]
+    
+    # 라벨 파일이 존재하지 않는 경우 필터링
+    # set 조회를 통해 빠른 검증이 가능합니다.
+    valid_paths = []
+    for img_p, lbl_p in zip(img_paths, lbl_paths):
+        if os.path.basename(lbl_p) in all_lbl_files_set:
+            valid_paths.append((img_p, lbl_p))
+
+    valid_img_paths = [p[0] for p in valid_paths]
+    valid_lbl_paths = [p[1] for p in valid_paths]
+
+    return valid_img_paths, valid_lbl_paths
