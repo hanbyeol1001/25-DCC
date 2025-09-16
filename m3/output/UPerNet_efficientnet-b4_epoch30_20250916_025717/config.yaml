@@ -1,0 +1,26 @@
+data_split:
+  val_ratio: 0.2
+device: cuda
+model:
+  architecture: UnetPlusPlus
+  encoder_name: efficientnet-b4
+  encoder_weights: imagenet
+  in_channels: 3
+  num_classes: 1
+output:
+  base_dir: ../../output
+  experiment_name: UPerNet_efficientnet-b4_epoch30_20250916_025717
+sampling:
+  enabled: false
+  num_samples: 100
+seed: 42
+source_data:
+  test_dir: ../../data/test
+  train_dir: ../../data/train
+training:
+  batch_size: 4
+  epochs: 30
+  learning_rate: 0.001
+  num_workers: 8
+validation:
+  val_period: 5

@@ -1,0 +1,2 @@
+epoch,train_loss,train_miou,val_miou
+1,0.1524,0.8179,-1.0000

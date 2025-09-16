@@ -14,8 +14,8 @@ sampling:
 # -- 데이터 경로 설정
 # 원본 데이터가 있는 Google Drive 경로
 source_data:
-  train_dir: '../../data/train/images'
-  test_dir: '../../data/test/images' # 베이스라인의 validation set이 이제 test set으로 사용됨
+  train_dir: '../../data/train'
+  test_dir: '../../data/test' # 베이스라인의 validation set이 이제 test set으로 사용됨
 
 # -- 데이터 분할 설정
 data_split:
@@ -23,18 +23,18 @@ data_split:
 
 # -- 모델 설정
 model:
-  architecture: 'DeepLabV3Plus'
-  encoder_name: 'efficientnet-b4'
+  architecture: 'UnetPlusPlus'
+  encoder_name: 'efficientnet-b7'
   encoder_weights: 'imagenet'
   in_channels: 3
   num_classes: 1
 
 # -- 학습 설정
 training:
-  epochs: 50
+  epochs: 30
   batch_size: 4
   learning_rate: 0.001
-  num_workers: 2
+  num_workers: 8
 
 # -- 검증 설정
 validation:

@@ -1,0 +1,101 @@
+2025-09-15 21:25:27,172 - INFO - --- Splitting Train/Validation Data ---
+2025-09-15 21:25:27,180 - INFO - --- FULL DATA MODE: Using all 8000 files for train... ---
+2025-09-15 21:25:27,199 - INFO - Total training data paths prepared: 8000
+2025-09-15 21:25:27,199 - INFO - Data prepared: 6400 train samples, 1600 validation samples.
+2025-09-15 21:26:16,605 - INFO - --- Starting Training ---
+2025-09-15 21:26:16,610 - INFO - All outputs for this run will be saved in: ../../output/UnetPlusPlus_efficientnet-b7_epoch30_20250915_212527
+2025-09-15 21:30:28,088 - INFO - 
+Ep01 | Train Loss 0.1569 mIoU 0.8137
+2025-09-15 21:30:28,089 - INFO - 
+2025-09-15 21:34:15,909 - INFO - 
+Ep02 | Train Loss 0.1139 mIoU 0.8567
+2025-09-15 21:34:15,910 - INFO - 
+2025-09-15 21:38:02,525 - INFO - 
+Ep03 | Train Loss 0.0998 mIoU 0.8718
+2025-09-15 21:38:02,526 - INFO - 
+2025-09-15 21:41:50,297 - INFO - 
+Ep04 | Train Loss 0.0897 mIoU 0.8842
+2025-09-15 21:41:50,297 - INFO - 
+2025-09-15 21:46:21,589 - INFO - 
+Ep05 | Train Loss 0.0826 mIoU 0.8930 | Val mIoU 0.8474
+2025-09-15 21:46:21,590 - INFO - 
+2025-09-15 21:46:22,189 - INFO - ✓ Best mIoU updated: 0.8474 (model saved to ../../output/UnetPlusPlus_efficientnet-b7_epoch30_20250915_212527/best_model.pth)
+2025-09-15 21:46:22,189 - INFO - 
+2025-09-15 21:50:09,746 - INFO - 
+Ep06 | Train Loss 0.0790 mIoU 0.8973
+2025-09-15 21:50:09,747 - INFO - 
+2025-09-15 21:53:56,830 - INFO - 
+Ep07 | Train Loss 0.0753 mIoU 0.9028
+2025-09-15 21:53:56,830 - INFO - 
+2025-09-15 21:57:45,437 - INFO - 
+Ep08 | Train Loss 0.0714 mIoU 0.9067
+2025-09-15 21:57:45,438 - INFO - 
+2025-09-15 22:01:35,744 - INFO - 
+Ep09 | Train Loss 0.0673 mIoU 0.9116
+2025-09-15 22:01:35,745 - INFO - 
+2025-09-15 22:05:43,664 - INFO - 
+Ep10 | Train Loss 0.0684 mIoU 0.9110 | Val mIoU 0.8237
+2025-09-15 22:05:43,665 - INFO - 
+2025-09-15 22:09:34,897 - INFO - 
+Ep11 | Train Loss 0.0623 mIoU 0.9187
+2025-09-15 22:09:34,898 - INFO - 
+2025-09-15 22:13:22,030 - INFO - 
+Ep12 | Train Loss 0.0609 mIoU 0.9203
+2025-09-15 22:13:22,031 - INFO - 
+2025-09-15 22:17:09,653 - INFO - 
+Ep13 | Train Loss 0.0590 mIoU 0.9227
+2025-09-15 22:17:09,653 - INFO - 
+2025-09-15 22:20:59,846 - INFO - 
+Ep14 | Train Loss 0.0582 mIoU 0.9232
+2025-09-15 22:20:59,847 - INFO - 
+2025-09-15 22:25:04,369 - INFO - 
+Ep15 | Train Loss 0.0561 mIoU 0.9260 | Val mIoU 0.8641
+2025-09-15 22:25:04,370 - INFO - 
+2025-09-15 22:25:05,039 - INFO - ✓ Best mIoU updated: 0.8641 (model saved to ../../output/UnetPlusPlus_efficientnet-b7_epoch30_20250915_212527/best_model.pth)
+2025-09-15 22:25:05,039 - INFO - 
+2025-09-15 22:28:54,530 - INFO - 
+Ep16 | Train Loss 0.0545 mIoU 0.9279
+2025-09-15 22:28:54,531 - INFO - 
+2025-09-15 22:32:44,121 - INFO - 
+Ep17 | Train Loss 0.0555 mIoU 0.9270
+2025-09-15 22:32:44,122 - INFO - 
+2025-09-15 22:36:31,310 - INFO - 
+Ep18 | Train Loss 0.0535 mIoU 0.9296
+2025-09-15 22:36:31,311 - INFO - 
+2025-09-15 22:40:20,461 - INFO - 
+Ep19 | Train Loss 0.0503 mIoU 0.9332
+2025-09-15 22:40:20,462 - INFO - 
+2025-09-15 22:44:26,511 - INFO - 
+Ep20 | Train Loss 0.0507 mIoU 0.9331 | Val mIoU 0.8465
+2025-09-15 22:44:26,511 - INFO - 
+2025-09-15 22:48:14,050 - INFO - 
+Ep21 | Train Loss 0.0514 mIoU 0.9325
+2025-09-15 22:48:14,051 - INFO - 
+2025-09-15 22:52:07,096 - INFO - 
+Ep22 | Train Loss 0.0478 mIoU 0.9362
+2025-09-15 22:52:07,096 - INFO - 
+2025-09-15 22:55:57,734 - INFO - 
+Ep23 | Train Loss 0.0463 mIoU 0.9380
+2025-09-15 22:55:57,735 - INFO - 
+2025-09-15 22:59:50,942 - INFO - 
+Ep24 | Train Loss 0.0453 mIoU 0.9398
+2025-09-15 22:59:50,963 - INFO - 
+2025-09-15 23:03:57,840 - INFO - 
+Ep25 | Train Loss 0.0447 mIoU 0.9405 | Val mIoU 0.8597
+2025-09-15 23:03:57,841 - INFO - 
+2025-09-15 23:07:49,363 - INFO - 
+Ep26 | Train Loss 0.0434 mIoU 0.9418
+2025-09-15 23:07:49,364 - INFO - 
+2025-09-15 23:11:42,621 - INFO - 
+Ep27 | Train Loss 0.0439 mIoU 0.9415
+2025-09-15 23:11:42,643 - INFO - 
+2025-09-15 23:15:38,424 - INFO - 
+Ep28 | Train Loss 0.0434 mIoU 0.9421
+2025-09-15 23:15:38,424 - INFO - 
+2025-09-15 23:19:28,433 - INFO - 
+Ep29 | Train Loss 0.0419 mIoU 0.9438
+2025-09-15 23:19:28,433 - INFO - 
+2025-09-15 23:23:37,018 - INFO - 
+Ep30 | Train Loss 0.0424 mIoU 0.9435 | Val mIoU 0.8602
+2025-09-15 23:23:37,018 - INFO - 
+2025-09-15 23:23:37,021 - INFO - --- Training Finished ---
